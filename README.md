@@ -36,8 +36,7 @@ Aplicación web diseñada para dos tipos de usuarios:
 ### Pasos de ejecución
 1. **Hardware:** Abre la carpeta `/arduino`, carga el archivo `.ino` a tu placa y verifica las conexiones de los pines según las directivas del código.
 2. **Backend:** Navega a la carpeta `/backend`, instala las dependencias `npm install` e inicia el servidor. La base de datos SQLite se inicializará automáticamente.
-3. **Frontend:** Navega a la carpeta `/frontend` y levanta el entorno de desarrollo (o abre el archivo `index.html` si es un proyecto estático).
-
+3. **Frontend:** Navega a la carpeta `/frontend` y levanta el entorno de desarrollo.
 ---
 
 ## 🛠️ Autores y Contribuciones
